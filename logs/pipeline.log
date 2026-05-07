@@ -1,0 +1,51 @@
+2024-01-15 09:00:00 - root - INFO - Initializing Weather Data Pipeline System
+2024-01-15 09:00:01 - root - INFO - City 'Mumbai' inserted/updated
+2024-01-15 09:00:01 - root - INFO - City 'Delhi' inserted/updated
+2024-01-15 09:00:01 - root - INFO - City 'Bangalore' inserted/updated
+2024-01-15 09:00:01 - root - INFO - City 'Chennai' inserted/updated
+2024-01-15 09:00:01 - root - INFO - City 'Kolkata' inserted/updated
+2024-01-15 09:00:01 - root - INFO - Initialized 5 cities
+2024-01-15 09:00:02 - root - INFO - Testing API connection...
+2024-01-15 09:00:03 - root - INFO - API connection test successful
+2024-01-15 09:00:03 - root - INFO - ✓ API connection successful
+2024-01-15 09:00:03 - root - INFO - Application initialization complete
+2024-01-15 09:00:03 - root - INFO - Starting Weather Data Pipeline System
+2024-01-15 09:00:03 - root - INFO - Starting scheduler...
+2024-01-15 09:00:03 - root - INFO - Pipeline scheduled to run every 60 minutes
+2024-01-15 09:00:03 - root - INFO - Scheduler started
+2024-01-15 09:00:03 - root - INFO - Scheduler thread started
+2024-01-15 10:00:00 - root - INFO - Executing pipeline at 2024-01-15 10:00:00
+2024-01-15 10:00:00 - root - INFO - Starting ETL Pipeline execution
+2024-01-15 10:00:00 - root - INFO - Starting EXTRACT phase
+2024-01-15 10:00:02 - root - INFO - Successfully extracted data for Mumbai
+2024-01-15 10:00:03 - root - INFO - Successfully extracted data for Delhi
+2024-01-15 10:00:04 - root - INFO - Successfully extracted data for Bangalore
+2024-01-15 10:00:05 - root - INFO - Successfully extracted data for Chennai
+2024-01-15 10:00:06 - root - INFO - Successfully extracted data for Kolkata
+2024-01-15 10:00:06 - root - INFO - EXTRACT phase complete: 5 records extracted
+2024-01-15 10:00:06 - root - INFO - Starting TRANSFORM phase
+2024-01-15 10:00:06 - root - INFO - Data validation successful for Mumbai
+2024-01-15 10:00:06 - root - INFO - Data transformed successfully for Mumbai
+2024-01-15 10:00:07 - root - INFO - Data validation successful for Delhi
+2024-01-15 10:00:07 - root - INFO - Data transformed successfully for Delhi
+2024-01-15 10:00:07 - root - INFO - Data validation successful for Bangalore
+2024-01-15 10:00:07 - root - INFO - Data transformed successfully for Bangalore
+2024-01-15 10:00:08 - root - INFO - Data validation successful for Chennai
+2024-01-15 10:00:08 - root - INFO - Data transformed successfully for Chennai
+2024-01-15 10:00:08 - root - INFO - Data validation successful for Kolkata
+2024-01-15 10:00:08 - root - INFO - Data transformed successfully for Kolkata
+2024-01-15 10:00:08 - root - INFO - TRANSFORM phase complete: 5 records transformed
+2024-01-15 10:00:08 - root - INFO - Starting LOAD phase
+2024-01-15 10:00:08 - root - INFO - Weather data inserted for Mumbai
+2024-01-15 10:00:08 - root - INFO - Weather data inserted for Delhi
+2024-01-15 10:00:08 - root - INFO - Weather data inserted for Bangalore
+2024-01-15 10:00:09 - root - INFO - Weather data inserted for Chennai
+2024-01-15 10:00:09 - root - INFO - Weather data inserted for Kolkata
+2024-01-15 10:00:09 - root - INFO - LOAD phase complete: 5 records loaded
+2024-01-15 10:00:09 - root - INFO - Checking for alert conditions
+2024-01-15 10:00:09 - root - INFO - Alert check complete: 2 alerts triggered
+2024-01-15 10:00:10 - root - INFO - Alert for Chennai: Temperature exceeded 30°C
+2024-01-15 10:00:10 - root - INFO - Alert for Kolkata: Humidity exceeded 75%
+2024-01-15 10:00:10 - root - INFO - ETL Pipeline execution complete. Status: SUCCESS, Time: 10.15s
+2024-01-15 10:00:10 - root - INFO - Pipeline run logged: SUCCESS
+2024-01-15 10:00:10 - root - INFO - Pipeline execution report: {'timestamp': '2024-01-15T10:00:10.123456', 'total_processed': 5, 'successful': 5, 'failed': 0, 'success_rate': 100.0, 'execution_time': 10.15, 'errors': []}
